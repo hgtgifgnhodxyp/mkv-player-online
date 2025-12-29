@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V is for Video</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="A simple, elegant local video player inspired by Alphabet.">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-block">V</div>
+        <nav>
+            <a href="#"></a>
+            <a href="#"></a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="content-wrapper">
+            <h1 class="hero-text">K is for playing your <span class="highlight">videos</span> locally.</h1>
+
+            <p class="description">
+                Simple, secure, and private playback directly in your browser.
+            </p>
+
+            <div class="input-container">
+                <div class="url-input-wrapper">
+                    <button id="browseBtn" class="primary-btn">Browse Files</button>
+                    <input type="file" id="fileInput" accept="video/*,.mkv" style="display: none;">
+                </div>
+            </div>
+
+            <div id="playerContainer" class="player-container hidden">
+                <div id="volumeOverlay" class="volume-overlay hidden">Volume: 100%</div>
+                <video id="videoPlayer" controls>
+                    Your browser does not support the video tag.
+                </video>
+                <div class="player-controls-hint">
+                    <span id="videoSourceLabel">No video loaded</span>
+                </div>
+            </div>
+
+            <div id="errorContainer" class="error-container hidden">
+                <p id="errorMessage"></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 V-Player. Inspired by open source</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
